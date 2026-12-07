@@ -1,0 +1,8 @@
+{
+  "name": "StatusPulse — WhatsApp Status Auto-Viewer & Heart Liker",
+  "description": "Real-time multi-account WhatsApp Web (Baileys) Status Auto-Viewer and Multi-Color Heart Reaction automation console with Pairing Code & QR authentication, Socket.IO telemetry, and persistent session storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

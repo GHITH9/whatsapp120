@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "VoxLine",
+    "slug": "voxline-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "voxline",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.voxline.mobile"
+    },
+    "android": {
+      "package": "com.voxline.mobile"
+    },
+    "plugins": [
+      "expo-secure-store",
+      [
+        "react-native-google-mobile-ads",
+        {
+          "androidAppId": "ca-app-pub-3940256099942544~3347511713",
+          "iosAppId": "ca-app-pub-3940256099942544~1458002511"
+        }
+      ]
+    ]
+  }
+}
